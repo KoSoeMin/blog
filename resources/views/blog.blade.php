@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="/css/app.css">
 </head>
 <body>
-    <h1>Hello World</h1>
-    <?= $blog; ?>
+    <h1><?= $blog->title ?></h1>
+    <p><?= $blog->body ?></p>
     <button> <a href="/">go back</a></button>
 </body>
 </html>
