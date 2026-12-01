@@ -7,8 +7,9 @@
     <link rel="stylesheet" href="/css/app.css">
 </head>
 <body>
-    <h1><?= $blog->title ?></h1>
-    <p><?= $blog->body ?></p>
+    <h1>{{ $blog->title }}</h1>
+    <p>{!! $blog->body !!}</p>
+    <p>Published at: {{ $blog->date }}</p>
     <button> <a href="/">go back</a></button>
 </body>
 </html>
